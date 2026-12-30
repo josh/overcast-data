@@ -49,8 +49,8 @@ overcast_episode_count{did_download="true",downloaded="false",feed_slug="automat
 overcast_episode_count{did_download="true",downloaded="false",feed_slug="automators-max",played="true"} 166.0
 overcast_episode_count{did_download="false",downloaded="false",feed_slug="automators-max",played="false"} 1.0
 overcast_episode_count{did_download="true",downloaded="true",feed_slug="upgrade",played="false"} 0.0
-overcast_episode_count{did_download="true",downloaded="false",feed_slug="upgrade",played="false"} 1.0
-overcast_episode_count{did_download="true",downloaded="false",feed_slug="upgrade",played="true"} 215.0
+overcast_episode_count{did_download="true",downloaded="false",feed_slug="upgrade",played="false"} 0.0
+overcast_episode_count{did_download="true",downloaded="false",feed_slug="upgrade",played="true"} 216.0
 overcast_episode_count{did_download="false",downloaded="false",feed_slug="upgrade",played="false"} 436.0
 overcast_episode_count{did_download="true",downloaded="true",feed_slug="the-indicator-from-planet-money-plus",played="false"} 0.0
 overcast_episode_count{did_download="true",downloaded="false",feed_slug="the-indicator-from-planet-money-plus",played="false"} 16.0
@@ -180,7 +180,7 @@ overcast_episode_count{did_download="true",downloaded="true",feed_slug="designed
 overcast_episode_count{did_download="true",downloaded="false",feed_slug="designed-in-california",played="false"} 0.0
 overcast_episode_count{did_download="true",downloaded="false",feed_slug="designed-in-california",played="true"} 25.0
 overcast_episode_count{did_download="false",downloaded="false",feed_slug="designed-in-california",played="false"} 0.0
-overcast_episode_count{did_download="true",downloaded="true",feed_slug="dica",played="false"} 0.0
+overcast_episode_count{did_download="true",downloaded="true",feed_slug="dica",played="false"} 1.0
 overcast_episode_count{did_download="true",downloaded="false",feed_slug="dica",played="false"} 0.0
 overcast_episode_count{did_download="true",downloaded="false",feed_slug="dica",played="true"} 4.0
 overcast_episode_count{did_download="false",downloaded="false",feed_slug="dica",played="false"} 0.0
@@ -243,8 +243,8 @@ overcast_episode_minutes{did_download="true",downloaded="false",feed_slug="autom
 overcast_episode_minutes{did_download="true",downloaded="false",feed_slug="automators-max",played="true"} 12567.1
 overcast_episode_minutes{did_download="false",downloaded="false",feed_slug="automators-max",played="false"} 0.0
 overcast_episode_minutes{did_download="true",downloaded="true",feed_slug="upgrade",played="false"} 0.0
-overcast_episode_minutes{did_download="true",downloaded="false",feed_slug="upgrade",played="false"} 130.0
-overcast_episode_minutes{did_download="true",downloaded="false",feed_slug="upgrade",played="true"} 23056.95
+overcast_episode_minutes{did_download="true",downloaded="false",feed_slug="upgrade",played="false"} 0.0
+overcast_episode_minutes{did_download="true",downloaded="false",feed_slug="upgrade",played="true"} 23186.95
 overcast_episode_minutes{did_download="false",downloaded="false",feed_slug="upgrade",played="false"} 42648.0
 overcast_episode_minutes{did_download="true",downloaded="true",feed_slug="the-indicator-from-planet-money-plus",played="false"} 0.0
 overcast_episode_minutes{did_download="true",downloaded="false",feed_slug="the-indicator-from-planet-money-plus",played="false"} 137.91666666666666
@@ -374,7 +374,7 @@ overcast_episode_minutes{did_download="true",downloaded="true",feed_slug="design
 overcast_episode_minutes{did_download="true",downloaded="false",feed_slug="designed-in-california",played="false"} 0.0
 overcast_episode_minutes{did_download="true",downloaded="false",feed_slug="designed-in-california",played="true"} 1031.0
 overcast_episode_minutes{did_download="false",downloaded="false",feed_slug="designed-in-california",played="false"} 0.0
-overcast_episode_minutes{did_download="true",downloaded="true",feed_slug="dica",played="false"} 0.0
+overcast_episode_minutes{did_download="true",downloaded="true",feed_slug="dica",played="false"} 46.0
 overcast_episode_minutes{did_download="true",downloaded="false",feed_slug="dica",played="false"} 0.0
 overcast_episode_minutes{did_download="true",downloaded="false",feed_slug="dica",played="true"} 162.0
 overcast_episode_minutes{did_download="false",downloaded="false",feed_slug="dica",played="false"} 0.0
